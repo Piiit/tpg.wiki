@@ -1,1 +1,3 @@
 Welcome to the tpg wiki!
+
+[[test|test]]
