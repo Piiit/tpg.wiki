@@ -1,4 +1,5 @@
- 
+Not implemented features for temporal bounds `ts` and `te`:
+* Floating-point Types: `NaN` is not allowed
+* `NULL` is not allowed
 
-* Floating-point Types: `NaN` must throw an error if found for `ts` or `te`
-* `NULL` is not allowed for `ts` and `te`, must throw an error
+#2
