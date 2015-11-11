@@ -11,5 +11,7 @@ With temporal primitives (aligner, normalizer):
 Temporal aggregation:
 - `SELECT *, COUNT(*) FROM e GROUP BY PERIOD WITH (ts, te);`
 
+This list is not finished yet!
+
 ## Future work ("a do-not-forget list"):
 * [Special Cases for Data Types](Special-cases-for-data-types)
